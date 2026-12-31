@@ -159,6 +159,84 @@ h1 span {
   transition: 0.9s;
   border-radius: 9px;
 }
+
+.about-sec {
+  width: 100%;
+  padding: 70px 8% 60px;
+  display: flex;
+}
+
+.first-heading {
+  background: #c7deff;
+  color: #102b5c;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-align: center;
+  /* align-items: center; */
+  font-size: 22px;
+  max-width: 20%;
+  font-weight: 700;
+}
+h2 {
+  color: #102b5c;
+  font-size: 68px;
+  font-weight: 700;
+}
+h2 span {
+  color: #2865b5;
+}
+h3 {
+  color: #102b5c;
+  font-size: 27px;
+  font-weight: 700;
+}
+.introduction {
+  color: #2a2828;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 8px;
+  margin-top: 5px;
+}
+.learn-btn {
+  padding: 12px 23px;
+  background-color: #102b5c;
+  border-radius: 20px;
+  border-style: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 9px;
+}
+.learn-btn a {
+  text-decoration: none;
+  color: #fff;
+}
+.my-image {
+  width: 100%;
+}
+.vision-mission {
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 71px;
+}
+.vision-mission-sec {
+  box-shadow: 9px 9px 19px 10px #ccc;
+  border-radius: 9px;
+  text-align: center;
+  cursor: pointer;
+  padding: 10px 16px;
+}
+.vision-mission-sec h4 {
+  color: #102b5c;
+  font-size: 20px;
+  font-weight: 700;
+}
+.vision-mission-sec p {
+  color: #2a2828;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 10px;
+}
 /* nav-responsive */
 /* mobile responsive */
 @media only screen and (min-width: 0px) and (max-width: 480px) {
